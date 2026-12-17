@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "endlessZombieHpMul": 1.0,
+  "endlessZombieDamageMul": 1.0,
+  "endlessSpawnIntervalMul": 1.0,
+  "endlessRewardMul": 1.0,
+  "campaignZombieHpMul": 1.0,
+  "campaignZombieDamageMul": 1.0,
+  "interstitialEnabled": true,
+  "interstitialEveryNights": 5,
+  "storyChapterEndInterstitial": true,
+  "storyRevivePerChapter": 2,
+  "storyAmmoPerChapter": 2,
+  "mobileVeryLowFieldCap": 36,
+  "mobileLowFieldCap": 48,
+  "noticeTr": "",
+  "noticeEn": ""
+}
